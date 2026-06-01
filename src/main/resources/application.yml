@@ -1,0 +1,15 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: demo-advisor
+  jackson:
+    date-format: yyyy-MM-dd
+    time-zone: GMT+8
+    default-property-inclusion: non_null
+
+logging:
+  level:
+    com.example.demo: DEBUG
+    org.springframework.web: INFO
